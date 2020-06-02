@@ -11,6 +11,6 @@
 4. Volunteer/Unpaid project/startup recruitment post
     * Must provide repo link
     * Must provide project/startup website link
-    * If the post is for a start-up, you Must provide business tax id to prove it your startup is real
+    * If the post is for a start-up, you Must provide business tax id to prove your startup is real
 
 
